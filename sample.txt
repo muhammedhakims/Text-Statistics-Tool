@@ -1,0 +1,1 @@
+Python makes it easier to build useful tools. Python is readable and practical.
